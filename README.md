@@ -61,7 +61,21 @@ curl -X POST http://localhost:8080/api/orders \
 Expected behavior:
 
 - `order-service` publishes to topic `orders-events`
+  <img width="1418" height="711" alt="Screenshot 2026-04-27 at 1 52 58 AM" src="https://github.com/user-attachments/assets/929c955d-7b0e-4005-a89d-7da0e6af3af0" />
+- 'kafka logs'
+  Run this command: docker exec -it kafka kafka-console-consumer \
+                  --bootstrap-server localhost:9092 \
+                  --topic orders-events \
+                  --from-beginning \
+                  --property print.key=true \
+                  --property print.value=true \
+                  --property value.deserializer=org.apache.kafka.common.serialization.StringDeserializer
+  <img width="1462" height="845" alt="Screenshot 2026-04-27 at 1 56 41 AM" src="https://github.com/user-attachments/assets/ed4dfdcc-8635-4ccc-abe3-1431703aa90f" />
+
+  
 - `payment-service` logs payment processing and persists the record to H2
+   <img width="1418" height="711" alt="Screenshot 2026-04-27 at 1 54 57 AM" src="https://github.com/user-attachments/assets/59ffb448-ae3d-42ae-9a09-5b816f21a979" />
+
 - `notification-service` logs a notification event
 
 ## Troubleshooting
