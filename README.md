@@ -75,6 +75,8 @@ Expected behavior:
   
 - `payment-service` logs payment processing and persists the record to H2
    <img width="1418" height="711" alt="Screenshot 2026-04-27 at 1 54 57 AM" src="https://github.com/user-attachments/assets/59ffb448-ae3d-42ae-9a09-5b816f21a979" />
+   <img width="2560" height="1440" alt="Screenshot 2026-04-27 at 2 15 38 AM" src="https://github.com/user-attachments/assets/6b2721bb-cd4f-4467-afc8-153f4d0896e1" />
+
 
 - `notification-service` logs a notification event
 
